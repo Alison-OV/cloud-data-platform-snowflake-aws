@@ -1,0 +1,11 @@
+pandas
+numpy
+boto3
+python-dotenv
+pyarrow
+fastparquet
+kaggle
+loguru
+pytest
+pytest-cov
+snowflake-connector-python
